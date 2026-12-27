@@ -1,0 +1,9 @@
+condition,metric,baseline,proposed,delta
+clean,accuracy,87.25,89.25,2.0
+clean,macro_f1,87.25,89.25,2.0
+blur,accuracy,85.05,88.25,3.2
+blur,macro_f1,85.01,88.25,3.24
+low_light,accuracy,73.8,87.75,13.95
+low_light,macro_f1,72.24,87.75,15.51
+fog,accuracy,82.2,87.85,5.65
+fog,macro_f1,82.0,87.85,5.85

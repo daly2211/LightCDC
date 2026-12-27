@@ -1,0 +1,35 @@
+Device: cuda | Total params: 1,131,298 | Trainable params: 789,506
+Augmentation policy: none
+Train images: 16800 | Val images: 4200 | Classes: {'damaged': 0, 'non_damaged': 1}
+Epoch 001/50 | train_loss 0.4085 | train_acc 80.89% | val_loss 0.3430 | val_acc 84.56% | ES counter 0 | saved best
+Epoch 002/50 | train_loss 0.3636 | train_acc 83.70% | val_loss 0.3342 | val_acc 85.31% | ES counter 0 | saved best
+Epoch 003/50 | train_loss 0.3484 | train_acc 84.40% | val_loss 0.3297 | val_acc 84.95% | ES counter 0 | saved best
+Epoch 004/50 | train_loss 0.3410 | train_acc 84.70% | val_loss 0.3197 | val_acc 86.14% | ES counter 0 | saved best
+Epoch 005/50 | train_loss 0.3376 | train_acc 84.97% | val_loss 0.3207 | val_acc 85.80% | ES counter 1
+Epoch 006/50 | train_loss 0.3312 | train_acc 85.22% | val_loss 0.3205 | val_acc 85.75% | ES counter 2
+Epoch 007/50 | train_loss 0.3204 | train_acc 85.94% | val_loss 0.3207 | val_acc 85.93% | ES counter 3
+Epoch 008/50 | train_loss 0.3191 | train_acc 85.77% | val_loss 0.3249 | val_acc 85.45% | ES counter 4
+Epoch 009/50 | train_loss 0.3157 | train_acc 86.04% | val_loss 0.3223 | val_acc 84.88% | ES counter 5
+Epoch 010/50 | train_loss 0.3148 | train_acc 86.09% | val_loss 0.3224 | val_acc 86.34% | ES counter 6
+Epoch 011/50 | train_loss 0.3127 | train_acc 86.08% | val_loss 0.3261 | val_acc 85.13% | ES counter 7
+Epoch 012/50 | train_loss 0.3102 | train_acc 86.10% | val_loss 0.3196 | val_acc 86.15% | ES counter 0 | saved best
+Epoch 013/50 | train_loss 0.3079 | train_acc 86.41% | val_loss 0.3210 | val_acc 85.74% | ES counter 1
+Epoch 014/50 | train_loss 0.3061 | train_acc 86.49% | val_loss 0.3210 | val_acc 85.60% | ES counter 2
+Epoch 015/50 | train_loss 0.2993 | train_acc 86.84% | val_loss 0.3199 | val_acc 85.27% | ES counter 3
+Epoch 016/50 | train_loss 0.2992 | train_acc 86.98% | val_loss 0.3216 | val_acc 85.72% | ES counter 4
+Epoch 017/50 | train_loss 0.2908 | train_acc 87.20% | val_loss 0.3322 | val_acc 84.88% | ES counter 5
+Epoch 018/50 | train_loss 0.2944 | train_acc 86.81% | val_loss 0.3338 | val_acc 85.83% | ES counter 6
+Epoch 019/50 | train_loss 0.2858 | train_acc 87.67% | val_loss 0.3177 | val_acc 85.72% | ES counter 0 | saved best
+Epoch 020/50 | train_loss 0.2847 | train_acc 87.47% | val_loss 0.3201 | val_acc 85.67% | ES counter 1
+Epoch 021/50 | train_loss 0.2777 | train_acc 87.65% | val_loss 0.3290 | val_acc 85.63% | ES counter 2
+Epoch 022/50 | train_loss 0.2779 | train_acc 87.74% | val_loss 0.3256 | val_acc 85.52% | ES counter 3
+Epoch 023/50 | train_loss 0.2728 | train_acc 88.20% | val_loss 0.3355 | val_acc 84.82% | ES counter 4
+Epoch 024/50 | train_loss 0.2731 | train_acc 87.86% | val_loss 0.3227 | val_acc 85.65% | ES counter 5
+Epoch 025/50 | train_loss 0.2615 | train_acc 88.45% | val_loss 0.3286 | val_acc 85.36% | ES counter 6
+Epoch 026/50 | train_loss 0.2598 | train_acc 88.56% | val_loss 0.3262 | val_acc 85.31% | ES counter 7
+Epoch 027/50 | train_loss 0.2535 | train_acc 89.00% | val_loss 0.3427 | val_acc 84.86% | ES counter 8
+Epoch 028/50 | train_loss 0.2524 | train_acc 89.09% | val_loss 0.3430 | val_acc 85.09% | ES counter 9
+Epoch 029/50 | train_loss 0.2487 | train_acc 89.28% | val_loss 0.3368 | val_acc 85.64% | ES counter 10
+Epoch 030/50 | train_loss 0.2458 | train_acc 89.52% | val_loss 0.3288 | val_acc 85.22% | ES counter 11
+Early stopping triggered after epoch 30
+Training finished in 2636.8s | best epoch 19 | best val loss 0.3177

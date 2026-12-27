@@ -1,0 +1,5 @@
+condition,n_samples,accuracy,macro_f1,weighted_f1,macro_precision,macro_recall
+clean,2000,87.25,87.25,87.25,87.26,87.25
+blur,2000,85.05,85.01,85.01,85.46,85.05
+low_light,2000,73.8,72.24,72.24,80.7,73.8
+fog,2000,82.2,82.0,82.0,83.69,82.2

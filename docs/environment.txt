@@ -1,0 +1,37 @@
+LightCDC controlled-reproduction project - environment record
+============================================================
+
+Machine: Windows-10-10.0.26300-SP0
+GPU: NVIDIA GeForce GTX 1660 SUPER, 6144 MiB, driver 610.88
+
+GPU virtual environment: D:\bev-local\venv-gpu (created with uv, Python 3.10.19)
+Note: the proposal's reference setup is Python 3.9 + PyTorch 2.5.1 (CUDA 11.8); we use the
+existing GPU venv as instructed instead of creating a fresh environment.
+
+Installed versions (recorded before any experiment):
+  python                       3.10.19
+  torch                        2.11.0+cu128
+  torchvision                  0.26.0+cu128
+  numpy                        2.2.6
+  pillow                       12.3.0
+  scikit-learn                 1.7.2
+  pandas                       2.3.3
+  matplotlib                   3.10.9
+  opencv-python-headless       5.1.0.95
+  tqdm                         4.70.1
+  scipy                        1.15.3
+  seaborn                      0.13.2   (added for the authors' inference module)
+  torchinfo                    1.8.0    (added for the authors' train module)
+  accelerate                   1.15.0
+  transformers                 5.17.0
+  pytorch-grad-cam             not installed (not required for this reproduction)
+
+Other environment notes:
+  - torch CUDA available: True (torch.version.cuda = 12.8).
+  - The authors' code imports seaborn (utils/inference.py) and torchinfo (train.py); neither was in
+    the venv, so `uv pip install --python D:\bev-local\venv-gpu\Scripts\python.exe torchinfo seaborn`
+    was run. No other packages were added.
+  - Pretrained ShuffleNetV2 x0.5 ImageNet weights (torchvision IMAGENET1K_V1) were pre-downloaded to
+    C:\Users\daly\.cache\torch\hub\checkpoints\shufflenetv2_x0.5-f707e7126e.pth (5.28 MB).
+  - Kaggle CLI 2.2.4 (OAuth, user dalychebbi) was used to access the dataset; the dataset was
+    stream-extracted from the Kaggle archive into data/ (no .zip retained).
